@@ -41,15 +41,9 @@
          <div class="subparent">
             <button onclick="addclick('%')" id="equi">%</button>
             <button id="fix" onclick="clearl()" >C</button>
-           
-
-            
+           </div>
          </div>
-         </div>
-        
-        
-
-    </div>
+     </div>
     <script>
         var data=document.getElementById("result");
         var cal=false
@@ -63,7 +57,6 @@
              {
                 data.value="Error"
              }
-
         }
         function addclick(input) {
 
@@ -71,8 +64,7 @@
         data.value = "";
         cal = false;
          }
-
-        data.value += input;
+         data.value += input;
         }
         function clearl()
         {
