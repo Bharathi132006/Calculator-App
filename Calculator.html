@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="styleC.css">
+</head>
+<body>
+    <div class="parent">
+        <div class="result">
+            <input type="text" id="result">
+        </div>
+        <div class="buttons">
+    
+        <div class="subparent">
+        <button onclick="addclick('+')">+</button>
+        <button onclick="addclick('7')">7</button>
+        <button onclick="addclick('8')">8</button>
+        <button onclick="addclick('9')">9</button>
+        </div>
+        <div class="subparent">
+            <button onclick="addclick('-')">-</button>
+            <button onclick="addclick('4')">4</button>
+            <button onclick="addclick('5')">5</button>
+            <button onclick="addclick('6')">6</button>
+        </div>
+          <div class="subparent">
+            <button onclick="addclick('*')">*</button>
+            <button onclick="addclick('1')">1</button>
+            <button onclick="addclick('2')" >2</button>
+            <button onclick="addclick('3')">3</button>
+        </div>
+        <div class="subparent">
+            <button onclick="addclick('/')">/</button>
+            <button onclick="addclick('0')">0</button>
+            <button onclick="addclick('.')" id="dot">.</button>
+            <button onclick="calculate()">=</button>
+        </div>
+         <div class="subparent">
+            <button onclick="addclick('%')" id="equi">%</button>
+            <button id="fix" onclick="clearl()" >C</button>
+           
+
+            
+         </div>
+         </div>
+        
+        
+
+    </div>
+    <script>
+        var data=document.getElementById("result");
+        var cal=false
+        function calculate()
+        {
+            try{
+                data.value=eval(data.value)
+                cal=true;
+            }
+             catch(error)
+             {
+                data.value="Error"
+             }
+
+        }
+        function addclick(input) {
+
+        if (cal) {
+        data.value = "";
+        cal = false;
+         }
+
+        data.value += input;
+        }
+        function clearl()
+        {
+            data.value=""
+        }
+    </script>
+    
+</body>
+</html>
